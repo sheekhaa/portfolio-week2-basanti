@@ -399,14 +399,14 @@ body{
         flex-direction: column;
         text-align: center;
         padding: 20px 0;
-        display: none; /
+        display: none; 
     }
 
     .nav-links li {
         margin: 15px 0;
     }
 
-    .nav-links-open {
+    .nav-links.open {
         display: flex 
     }
 }
