@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Portfolio</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+  <header id="hero">
+    <video autoplay loop muted id="video-background">
+          <source src="sample.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- navigation bar -->
+    <nav class="navbar">
+       <button id="menu-button" class="menu-btn">☰</button>
+    	<span class="logo"> My Portfolio </span>     
+    		<ul class="nav-links">
+    			<li> <a href="#about">About</a></li>
+    			<li> <a href="#skills">Skills</a> </li>
+    			<li> <a href="#project">Projects</a> </li>
+    			<li> <a href="#contacts">Contact</a></li>
+    		</ul> 
+    </nav>
+   		<!-- hero content -->
+    	<div class="hero-content" id="about">
+    		<h5>Shikha Kandel</h5>
+    		<p>Frontend Developer & UI/UX Enthusiast</p> 
+    	</div>
+    </header>
+
+    <!-- main content -->
+    <!-- skills section -->
+    <section class="skills" id="skills">
+    	<p class="section-line">Skills</p> 
+      <div class="skills-content">
+
+        <div class="skills-card">
+          <p class="skills-text">HTML</p>
+          <img src="Images/html.png" alt="">          
+        </div>
+
+        <div class="skills-card">
+          <p class="skills-text">CSS</p>
+          <img src="Images/css.png" alt="">
+        </div>
+
+        <div class="skills-card">
+          <p class="skills-text">JAVASCRIPT</p>
+          <img src="Images/js.png" alt="">          
+        </div>
+
+        <div class="skills-card">
+          <p class="skills-text">PHP</p>
+          <img src="Images/php.jpeg" alt="">          
+        </div>
+
+        <div class="skills-card">
+          <p class="skills-text">JAVA</p>
+          <img src="Images/java.jpeg" alt="">          
+        </div>
+
+        <div class="skills-card">
+          <p class="skills-text">PYTHON</p>
+          <img src="Images/python.jpeg" alt="">          
+        </div>
+        
+      </div>  
+    </section>
+
+    <!-- projects section -->
+    <section class="projects" id="project">
+      <p class="section-line">Projects</p>
+      <div class="project-content">
+        <div class="project-card">
+      <img src="Images/CRM dashboard.jpeg" alt="">
+      <h6>Customer Management Dashboard</h6>
+      <p>This project is a responsive dashboard that allows users to efficiently manage customer records through simple CRUD operations. The dashboard is designed with a clean UI and smooth user flow, making customer data management faster, organized and user-friendly.</p>     
+    </div>
+
+    <div class="project-card">      
+      <img src="Images/finance dashboard.jpeg" alt="">
+      <h6>Finance Management Dashboard</h6>
+      <p>This dashboard helps users track and manage financial data efficiently with tables and charts. It supports adding, editing and deleting records along with easy filtering and search options. The interface is responsive, providing clear view and smooth navigation for financial management tasks.</p>      
+    </div>
+
+    <div class="project-card">
+      <img src="Images/Libraries project.jpeg" alt="">
+      <h6>Library Management Systyem</h6>
+      <p>This system allows users to manage books, members and borrowing records effectively. It supports CRUD operations for books and members, searchable listings and issue/return tracking. The dashboard is designed for ensuring organized library management and easy access to information.</p>     
+    </div>
+
+    <div class="project-card">
+      <img src="Images/react project.jpeg" alt="">
+      <h6>React Project</h6>
+      <p>This React-based project demonstrates dynamic UI development with reusable components, state management and responsive design. It includes interactive forms, tables and data visualization features. The project highlights smooth user experience in modern front-end development techniques.</p>      
+    </div>
+
+    <div class="project-card">
+      <img src="Images/ride sharing dashboard.jpeg" alt="">
+      <h6>Ride sharing Management System</h6>
+      <p>This system allows users to manage rides, drivers and passengers efficiently. It includes CRUD operations, search and filter functionality and real-time status updates. The dashboard is responsive and user-friendly, designed to simplify ride management.</p>      
+    </div>
+
+    <div class="project-card">
+      <img src="Images/Student Portal.jpeg" alt="">
+      <h6>Student Management System</h6>
+      <p>This portal enables efficient student data management including enrollment, grades and attendance tracking. It supports adding, updating and deleting records with search and filter options. The dashboard provides a clean, responsive interface for easy and organized academic management.</p>     
+    </div>
+
+    <div class="project-card">
+      <img src="Images/Weather Forecast Dashboard.jpeg" alt="">
+      <h6>Customer Management</h6>
+      <p>This dashboard displays real-time weather data with interactive charts and forecasts. Users can search locations, view temperature, humidity and weather trends. The interface is responsive and visually clear providing a seamless experience for accessing weather information.</p>     
+    </div>
+      </div>      
+    </section>
+
+    <!-- contact section -->
+    <section class="contacts" id="contacts">
+      <p class="section-line">Contacts</p>
+      <form class="contact-content" id="contact-form-id">
+      <div class="contact-form">
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter Name">  
+      </div>
+
+      <div class="contact-form">
+        <label>Email:</label>
+        <input type="Email" id="email" placeholder="Enter Email"> 
+      </div>
+
+      <div class="contact-form">
+        <label>Phone Number:</label>
+        <input type="Number" id="number" placeholder="Enter Phone Number">  
+      </div>
+
+      <div class="contact-form">
+        <label>Comment:</label>
+        <textarea id="comment" placeholder="Give your feedback"></textarea>
+      </div>
+
+      <div class="contact-form-btn">
+        <button type="submit" >Submit</button>
+      </div>
+
+      <div id="form-message" style="margin-top:5px; ">
+        
+      </div>
+    </form>
+    </section>
+
+    <!-- footer section -->
+    <section class="footer-content">
+      <footer>© 2025 All Right Reserved | Shikha</footer>
+   </section>
+
+
+	<script src="index.js"></script> 
+</body>
+</html>
